@@ -1,0 +1,6 @@
+@ShopLite_HostAddress = http://localhost:5076
+
+GET {{ShopLite_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

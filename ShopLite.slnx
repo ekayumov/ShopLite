@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/ShopLite.Api/">
+    <Project Path="ShopLite.Api/ShopLite.csproj" />
+  </Folder>
+  <Folder Name="/Элементы решения/">
+    <File Path="docker-compose.kafka.yml" />
+  </Folder>
+  <Project Path="ShopLite.Application/ShopLite.Application.csproj" />
+  <Project Path="ShopLite.Domain/ShopLite.Domain.csproj" />
+  <Project Path="ShopLite.Infrastructure/ShopLite.Infrastructure.csproj" />
+  <Project Path="ShopLite.Tests/ShopLite.Tests.csproj" />
+</Solution>
